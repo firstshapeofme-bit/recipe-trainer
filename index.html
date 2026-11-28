@@ -323,9 +323,13 @@
 
     .gallery {
       display: grid;
-      grid-template-columns: 1fr 1fr 1.35fr;
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
       align-items: stretch;
+    }
+
+    .shot-card.wide {
+      grid-column: 1 / -1;
     }
 
     .shot-card {
@@ -514,9 +518,9 @@
             <img src="img/screen-practice.jpg" alt="재료 순서 및 용량 선택 연습 화면">
             <div class="shot-caption">실전 CHECK 채점 · 힌트 및 오답 복습</div>
           </div>
-          <div class="shot-card">
-            <img src="img/screen-hitzone.jpg" alt="실제 매장 바 사진 가로 히트존 연습 화면">
-            <div class="shot-caption">가로 모드 히트존 · 실제 바 테이블 그대로 터치 연습</div>
+          <div class="shot-card wide">
+            <img src="img/screen-hitzone.jpg" alt="실제 매장 바 사진 가로 모드 실전 연습 화면">
+            <div class="shot-caption">가로 모드 실전 연습 · 넓은 매장 바 테이블 사진 그대로 터치</div>
           </div>
         </div>
       </div>
