@@ -4,4 +4,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://firstshapeofme-bit.github.io/recipe-trainer/sitemap.xml
+Sitemap: https://recipe.longbye.com/sitemap.xml
